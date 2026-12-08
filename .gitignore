@@ -1,0 +1,26 @@
+# Python / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models & large files
+*.h5
+*.keras
+*.pkl
+*.zip
+
+# OS
+.DS_Store
+
+# Data, vector DBs and model outputs
+*.jsonl
+mock_database.json
+chroma*/
+outputs/
+*_lora/

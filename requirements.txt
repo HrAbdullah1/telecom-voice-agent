@@ -1,0 +1,16 @@
+unsloth
+trl
+peft
+accelerate
+bitsandbytes
+transformers
+datasets
+torch
+langchain_community
+langchain_text_splitters
+langchain_chroma
+sentence-transformers
+faster-whisper
+edge-tts
+nest_asyncio
+scikit-learn
